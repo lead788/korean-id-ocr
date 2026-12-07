@@ -1,6 +1,6 @@
 {
   "name": "korean-id-ocr",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "주민등록증·운전면허증 이미지에서 항목을 추출하는 OCR Node.js 라이브러리 | Extract fields from Korean resident ID card and driver license images.",
   "keywords": [
     "korean",
