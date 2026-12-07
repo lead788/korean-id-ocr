@@ -1,0 +1,53 @@
+{
+  "name": "korean-id-ocr",
+  "version": "1.0.0",
+  "description": "주민등록증·운전면허증 이미지에서 항목을 추출하는 OCR Node.js 라이브러리 | Extract fields from Korean resident ID card and driver license images.",
+  "keywords": [
+    "korean",
+    "korea",
+    "id-card",
+    "id-ocr",
+    "driver-license",
+    "ocr",
+    "kyc",
+    "신분증OCR",
+    "주민등록증OCR",
+    "운전면허증OCR",
+    "신분증인식",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/ocr_identi1?utm_source=npm&utm_medium=lib&utm_campaign=korean-id-ocr",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-id-ocr.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-id-ocr/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
